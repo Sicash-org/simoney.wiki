@@ -1,59 +1,63 @@
-Coin Properties
+# Coin Properties
 
-Algorithm	        
+## Algorithm	        
 Scrypt Proof of Work and Proof of Stake
 
-Coin name	       
+## Coin name	       
 SiMoney
 
-Coin abbreviation	
+## Coin abbreviation	
+
 SIM
 
-Public address letter	
+## Public address letter	
 S
 
-Public address letter testnet	
+## Public address letter testnet	
 S
 
-RPC port	
+## RPC port	
 36471
 
-P2P port	
+## P2P port	
 36472
 
-Block reward	
+## Block reward	
 2 coins
 
-Block reward (PoS)	
+## Block reward (PoS)	
 3 coins
 
-Premine	
+## Premine	
 15000000 coins
 
-Website URL	HTTPS://www.sicash.org
-Github URL	HTTPS://github.com/sicash-org/simoney
+## Website URL	
+HTTPS://www.sicash.org
+## Github URL	
+HTTPS://github.com/sicash-org/simoney
 
-Last PoW block	
+## Last PoW block	
 block 1000
 
-Min. stake age	
+## Min. stake age	
 21 hours
 
-Max. stake age	
+## Max. stake age
+
 Unlimited
 
-Coinbase maturity	
+## Coinbase maturity	
 13 ( + 1 default confirmation) blocks
 
-Target spacing	
+## Target spacing	
 5 minutes
 
-Target timespan	
+## Target timespan	
 55 minutes
 
-Transaction confirmations	
+## Transaction confirmations	
 8 ( + 1 default confirmation) blocks
 
-Timestamp	
+## Timestamp	
 May you receive a blessing every time you use SiMoney
 
