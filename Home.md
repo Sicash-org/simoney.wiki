@@ -1,6 +1,6 @@
 Welcome to the simoney wiki!
 
-SiMoney by [sicash.org](https://www.sicash.org/simony/)
+SiMoney by Sicash Limited a.k.a [sicash.org](https://www.sicash.org/simony/)
 
 Our fiirst coin, SiMoney,  is not for grumpy people.  
 
