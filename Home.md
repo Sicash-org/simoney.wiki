@@ -24,8 +24,6 @@ SiMoney rewards behavour that is better for the enviroment.  Some other coins de
 
 SiMoney encourages miners not to abuse the environment (quite so much) by giving them more rewards (currently valueless coin) for POS than POW. Lets all make life a little fairer for ourselfs. We can all admire JFKs speach about the moon shot. However,  we are not doing this because "It is hard", we are doing it because it is easy, and it should be done. Using SiMoney is easy, and we should all be doing it, it is a quick win/win for everyone. Its low hanging fruit. 
 
-| no website designers were harmed (or even employed) during the creation of our simoney webpage (even the page link is spelt incorrectly) one day they might be... haha | 
-
 Go to the website to see the ‘BUTTON THAT WILL NEVER WORK’ and press it if you agree with the pledge
 In both the ‘BUTTON THAT WILL NEVER WORK’ and in every SiMoney coin there is a seed of hope, a sincere wish of a blessing to whomever uses it. By pressing ‘BUTTON THAT WILL NEVER WORK’ you agree to do no evil with SiMoney.  Many will say that, it will never work, but that is dependant on you.  People had no guarantee early crypto currencies like Bitcoin would be adopted, and we all know they are in a real sense worthless. They will “never work”, or produce anything. However, people believed in them. 
 
